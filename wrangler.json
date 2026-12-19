@@ -1,0 +1,22 @@
+{
+  "name": "waid",
+  "main": "worker.js",
+  "compatibility_date": "2025-10-01",
+  "build": { "command": "node build-assets.mjs" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/index.html", "/manage", "/manage/*"]
+  },
+  "vars": {
+    "ACCESS_TEAM": "daviddion",
+    "ACCESS_AUD": "1aab604aaa872e5bec0f25b5423c3ed3f326de5fc699a37f9f94276bccfdb712"
+  },
+  "d1_databases": [
+    {
+      "binding": "SHOWS",
+      "database_name": "waid-shows",
+      "database_id": "3ad04756-4bd3-4ad3-8fba-fcdfc2410f74"
+    }
+  ]
+}
