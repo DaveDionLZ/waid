@@ -50,6 +50,8 @@ function loadLibrary(file) {
 }
 Promise.all(['photoswipe', 'photoswipe-lightbox'].map(loadLibrary)).then(() => {
   const lightbox = new PhotoSwipeLightbox({
+    // The bundled PhotoSwipe stylesheet scopes the overlay and controls to .pswp.brx.
+    mainClass: 'brx',
     gallery: '.photos', children: 'a', pswpModule: PhotoSwipe5,
     showHideAnimationType: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'zoom'
   });
